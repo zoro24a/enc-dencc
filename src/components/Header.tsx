@@ -3,7 +3,7 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
-import { ShieldCheck, Lock, Unlock, Eye, EyeOff, Bell, Settings } from 'lucide-react'; // Added Search, Bell, Settings
+import { ShieldCheck, Lock, Unlock, Eye, EyeOff } from 'lucide-react'; // Removed Bell, Settings
 import { ThemeToggle } from './ThemeToggle';
 
 const Header = () => {
@@ -52,15 +52,9 @@ const Header = () => {
         </Button>
 
         {/* Quick Actions and Theme Toggle */}
-        <div className="ml-auto flex items-center space-x-2"> {/* Added flex items-center and space-x-2 */}
-          <Button variant="ghost" size="sm" className="h-8 w-8 px-0">
-            <Bell className="h-[1.2rem] w-[1.2rem]" />
-            <span className="sr-only">Notifications</span>
-          </Button>
-          <Button variant="ghost" size="sm" className="h-8 w-8 px-0">
-            <Settings className="h-[1.2rem] w-[1.2rem]" />
-            <span className="sr-only">Settings</span>
-          </Button>
+        <div className="ml-auto flex items-center space-x-2">
+          {/* Removed Notification Button */}
+          {/* Removed Settings Button */}
           <ThemeToggle />
         </div>
       </nav>
